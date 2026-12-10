@@ -1,6 +1,12 @@
 # Changelog
 
-## Unreleased
+## 0.3.0
+
+Each counted sequence can now be traced back to where it occurred:
+`sequence_occurrences` gives the start of every counted window, per subject, so timing
+summaries come from the same windows the analysis counted. Nothing here changes a
+count, a statistic or a significance call; results gain a `counts_digest` that lets the
+recount confirm it matches.
 
 ### Added
 
